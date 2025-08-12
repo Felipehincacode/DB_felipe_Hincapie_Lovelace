@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./app/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>ExpertSoft</title>
+</head>
+
+<body class="p-4">
+
+    <h1 class="mb-4"> ExpertSoft transactios CRUD </h1>
+
+    <!-- Formulario -->
+    <form id="transactionForm" class="mb-4">
+        <input type="hidden" id="ID_transaction">
+
+        <div class="row g-3">
+            <div class="col-md-2">
+                <input type="number" class="form-control" id="ID_number" placeholder="please write your id number" required>
+            </div>
+        
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary w-100">submit</button>
+            </div>
+        </div>
+    </form>
+
+    <!-- Tabla -->
+     <h2>Actual billing period</h2>
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>ID_transaction</th>
+                <th>date_transaction</th>
+                <th>amount Paid</th>
+                <th>transaction_state</th>
+                <th>platform</th>
+                <th>ID_number</th>
+                
+            </tr>
+        </thead>
+        <tbody id="tablatransactions">
+            <!-- Datos dinámicos -->
+        </tbody>
+    </table>
+
+       <!-- Tabla -->
+     <h2>Client info</h2>
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>ID_number</th>
+                <th>Name</th>
+                <th>adress</th>
+                <th>phone</th>
+                <th>email</th>
+                <th>platform</th>
+            </tr>
+        </thead>
+        <tbody id="tablaclients">
+            <!-- Datos dinámicos -->
+        </tbody>
+
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Id_billing</th>
+                <th>billin_period</th>
+                <th>amount_billed</th>
+                <th>ID_number</th>
+                
+            </tr>
+        </thead>
+        <tbody id="tablabilling">
+            <!-- Datos dinámicos -->
+        </tbody>
+    </table>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script type="module" src="./app/js/main.js"></script>
+</body>
+
+</html>
